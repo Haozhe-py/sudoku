@@ -14,4 +14,5 @@ make
 If you've already compiled, run `./sudoku` directly.
 
 **Windows:**
+
 You may have to use your IDE (e.g. Dev-C++, Visual Studio) to compile it.
